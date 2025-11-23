@@ -1,0 +1,252 @@
+.home-page {
+  position: absolute;
+  background-image: url("../pages/assets/wallpaperflare.com_wallpaper.jpg");
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+}
+
+.home-page::before{
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: #253039d4;
+  z-index: -1;
+  backdrop-filter: blur(2px);
+
+}
+
+.category-list {
+  padding: 30px;
+  width: 95%;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #1d252c;
+  margin: 20px;
+  padding: 15px;
+  border-radius: 20px;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  
+  /* border: 4px solid rgb(4, 40, 93); */
+}
+
+.category-list::-webkit-scrollbar {
+  margin-bottom: 10px;
+  background-color: #1d252c;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  box-shadow: 0px 0px 10px 0px rgb(4, 40, 93);
+}
+
+.category-list::-webkit-scrollbar-thumb {
+  background-color: rgb(4, 40, 93);
+  border-radius: 30px;
+}
+
+.cat-circle {
+  display: flex;
+  border-radius: 10%;
+  width: 350px;
+  height: 50px;
+  background-color: #0b5eb2;
+  color: rgb(87, 244, 20);
+  border: none;
+  text-align: center;
+  font-weight: 700;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 20px;
+  font-size: 18px;
+  margin: 5px;
+  gap: 10px;
+  flex-direction: row;
+  box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.371);
+  transition: all ease 0.2s;
+}
+.cat-circle:hover {
+  cursor: pointer;
+  background-color: #094d91;
+  color: rgb(89, 255, 0);
+}
+
+.ad-img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  border-bottom-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+}
+.illousion {
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  position: relative;
+  border-bottom-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+}
+.illousion::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  border-bottom-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+  background-color: #1d252c59;
+  z-index: 1;
+}
+
+/*  time to style the title and desc */
+
+.ad-container {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  z-index: 2;
+  display: flex;
+  height: 100%;
+  backdrop-filter: blur(2px);
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 50px;
+  gap: 10px;
+  background-color: #1d252cd1;
+  border-bottom-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+  box-shadow: 0px 0px 10px 0px rgb(0, 0, 0), inset 0px 0px 10px 0px rgb(0, 0, 0);
+}
+
+.text-container {
+  display: flex;
+  flex-direction: column;
+  width: 60%;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 50px;
+  gap: 40px;
+}
+.Title {
+  font-size: 80px;
+
+  letter-spacing: 3.5px;
+  font-weight: bolder;
+  background: linear-gradient(160deg, rgb(31, 255, 1), rgb(0, 149, 255));
+  color: transparent;
+  letter-spacing: 3.5px;
+  -webkit-background-clip: text;
+  text-transform: uppercase;
+  background-color: transparent;
+  border: 5px solid rgb(0, 195, 255);
+  border-radius: 20px;
+  padding: 15px;
+}
+.img-for-logo {
+  width: 150px;
+  height: 150px;
+}
+.shop-btn {
+  padding: 10px 5px;
+  background: linear-gradient(120deg, rgb(1, 72, 110), rgb(1, 127, 194));
+  color: rgb(47, 255, 0);
+  text-shadow: 0px 0px 5px rgb(47, 255, 0);
+  font-size: 25px;
+  border-radius: 10px;
+  border: none;
+  width: 25%;
+  height: 10%;
+  margin-bottom: 30px;
+  margin-right: 20px;
+  cursor: pointer;
+  font-weight: 700;
+  background-size: 200% 200%;
+  box-shadow: 0px 0px 10px 1px rgba(0, 0, 0, 0.639);
+  background-position: 50% 0;
+  transition: all ease 0.2s;
+}
+
+.shop-btn:hover {
+  background-position: 100% 50%;
+  letter-spacing: 2px;
+  color: rgb(94, 255, 0);
+}
+
+.text-add {
+  font-size: 30px;
+  color: rgb(104, 254, 18);
+  text-transform: capitalize;
+  font-weight: bold;
+  caret-color: transparent;
+  line-height: 1.5;
+}
+
+@media (max-width: 1579px) {
+  .ad-img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    border-bottom-left-radius: 60px;
+    border-bottom-right-radius: 60px;
+    object-fit: cover;
+  }
+  .illousion {
+    width: 100%;
+    height: 80%;
+    z-index: -1;
+    position: relative;
+    border-bottom-left-radius: 60px;
+    border-bottom-right-radius: 60px;
+    margin-bottom: 2rem;
+  }
+  .Title {
+    font-size: 30px;
+    text-align: center;
+    display: -webkit-inline-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient:vertical;
+  }
+  .text-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .text-add {
+    font-size: 20px;
+    width: 90%;
+  }
+  .ad-container {
+    padding: 10px;
+    justify-content: center;
+    border-bottom-left-radius: 60px;
+    border-bottom-right-radius: 60px;
+  }
+  .shop-btn {
+    font-size: 1.5em;
+    width: 35%;
+    height: 10%;
+  }
+  .illousion::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 80%;
+    border-bottom-left-radius: 60px;
+    border-bottom-right-radius: 60px;
+    background-color: rgba(0, 94, 255, 0.446);
+    z-index: 1;
+  }
+}

@@ -1,0 +1,145 @@
+.product-page {
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  background-image: url("../pages/assets/wallpaperflare.com_wallpaper.jpg");
+  background-size:contain;
+  background-size: 100% 150%;
+  padding: 0;
+  
+
+}
+.product-page::before{
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-color: #081823cb;
+  backdrop-filter: blur(2px);
+
+}
+
+.product-img-info {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  object-fit: cover;
+  filter: brightness(1.1) contrast(1.1) sharpness(1.2);
+  transition: all ease-in-out 0.3s;
+}
+
+.product-img-info:hover {
+  transform: scale(1.05);
+}
+.checkout-btn:hover {
+  background-color: #00b7ff;
+  transition: background-color 0.3s ease;
+}
+.product-container-info {
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 10px;
+  /* height: fit-content; */
+  border-radius: 10px;
+  gap: 10px;
+  width: 100%;
+  height: 100%;
+  margin-top: 50px auto;
+  padding: 20px;
+}
+
+.data-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 20px;
+  height: 100%;
+  padding: 50px;
+
+  .pro-name {
+    color: #ffffff;
+  }
+
+  .description {
+    color: #ffffff;
+    font-weight: 900;
+    text-align: left;
+  }
+}
+.category {
+  color: rgb(54, 168, 249);
+  font-size: 20px;
+}
+
+.publisher {
+  color: rgb(54, 168, 249);
+}
+.unique {
+  color: rgb(54, 168, 249);
+}
+.developer {
+  color: rgb(54, 168, 249);
+}
+.pro-price {
+  font-weight: 500;
+  color: #ffffff;
+}
+.content {
+  height: 100%;
+}
+
+.unique {
+  color: rgb(9, 145, 242);
+  font-weight: 700;
+}
+
+.pricing-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+  align-items: left;
+  font-weight: 700;
+}
+
+.check-out {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  padding: 10px;
+  margin: 30px;
+  background-color: rgb(8, 156, 215);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 22px;
+  transition: all ease 0.2s;
+  font-weight: 800;
+}
+
+.check-out:hover {
+  cursor: pointer;
+  background-color: rgb(4, 66, 147);
+}
+
+.uniqueP {
+  text-decoration: line-through;
+  color: rgb(251, 81, 81);
+}
+
+@media (max-width: 991px) {
+  .product-container-info {
+    flex-wrap: wrap;
+    margin-top: -5px !important;
+  }
+  .pro-name {
+    font-size: 20px;
+  }
+  .product-img-info {
+    width: 100%;
+  }
+}
